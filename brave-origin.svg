@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Brave Origin</title>
+  <defs>
+    
+    <linearGradient id="glassRim" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="72%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cornerGlow" cx="26%" cy="14%" r="62%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bgPearl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#fff4ef"/>
+      <stop offset="100%" stop-color="#f2dfd7"/>
+    </linearGradient>
+    <linearGradient id="braveMane" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#ff8c2e"/>
+      <stop offset="50%" stop-color="#fb4c1d"/>
+      <stop offset="100%" stop-color="#d41432"/>
+    </linearGradient>
+    <linearGradient id="braveManeDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e83d14"/>
+      <stop offset="100%" stop-color="#a80f2a"/>
+    </linearGradient>
+    <linearGradient id="braveFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f7e6df"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Soft elevation shadow (QtSvg-native) -->
+  <g transform="translate(0 16) translate(256 256) scale(1.02) translate(-256 -256)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.10"/>
+  </g>
+  <g transform="translate(0 10) translate(256 256) scale(1.008) translate(-256 -256)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.16"/>
+  </g>
+  <g transform="translate(0 4)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.22"/>
+  </g>
+  <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="url(#bgPearl)"/>
+  <g transform="translate(256 262) scale(0.84) translate(-256 -256)">
+    <!-- Soft emblem shadow -->
+    <path d="M 140,76 L 198,92 C 228,74 284,74 314,92 L 372,76 L 424,158 C 430,170 426,184 416,196 L 386,258 L 368,354 C 362,380 344,398 318,412 L 256,442 L 194,412 C 168,398 150,380 144,354 L 126,258 L 96,196 C 86,184 82,170 88,158 Z" fill="#7a1500" fill-opacity="0.18" transform="translate(0 12)"/>
+    <!-- Iconic Brave lion shield silhouette -->
+    <path d="M 140,76 L 198,92 C 228,74 284,74 314,92 L 372,76 L 424,158 C 430,170 426,184 416,196 L 386,258 L 368,354 C 362,380 344,398 318,412 L 256,442 L 194,412 C 168,398 150,380 144,354 L 126,258 L 96,196 C 86,184 82,170 88,158 Z" fill="url(#braveMane)"/>
+    <!-- Right-side deeper sculptural shading -->
+    <path d="M 256,78 C 280,78 300,84 314,92 L 372,76 L 424,158 C 430,170 426,184 416,196 L 386,258 L 368,354 C 362,380 344,398 318,412 L 256,442 Z" fill="url(#braveManeDark)" fill-opacity="0.32"/>
+    <!-- White geometric lion face mask -->
+    <path d="M 164,152 L 216,174 L 256,162 L 296,174 L 348,152 L 374,202 L 346,244 L 352,294 L 314,322 L 336,348 L 256,396 L 176,348 L 198,322 L 160,294 L 166,244 L 138,202 Z" fill="url(#braveFace)"/>
+    <!-- Sculpted brow & nose bridge -->
+    <path d="M 168,184 L 230,204 L 214,226 L 172,212 Z" fill="url(#braveMane)"/>
+    <path d="M 344,184 L 282,204 L 298,226 L 340,212 Z" fill="url(#braveManeDark)"/>
+    <!-- Bridge & triangle nose -->
+    <path d="M 234,206 L 256,196 L 278,206 L 270,278 L 256,294 L 242,278 Z" fill="#f7d7ca"/>
+    <path d="M 222,282 L 256,272 L 290,282 L 256,316 Z" fill="url(#braveMane)"/>
+    <!-- Mouth & noble chin accent -->
+    <path d="M 218,334 L 256,356 L 294,334 L 256,342 Z" fill="#e63e1c"/>
+  </g>
+  
+  <!-- Liquid Glass specular sheen & luminous rim (strictly inside squircle) -->
+  <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="url(#cornerGlow)"/>
+  <path d="M 256,40 C 371,40 420,40 446,66 C 464,84 470,118 472,192 C 386,232 126,232 40,192 C 42,118 48,84 66,66 C 92,40 141,40 256,40 Z" fill="url(#topSheen)"/>
+  <path d="M 256,40 C 371,40 420,40 446,66 C 472,92 472,141 472,256 C 472,371 472,420 446,446 C 420,472 371,472 256,472 C 141,472 92,472 66,446 C 40,420 40,371 40,256 C 40,141 40,92 66,66 C 92,40 141,40 256,40 Z" fill="none" stroke="url(#glassRim)" stroke-width="5"/>
+</svg>

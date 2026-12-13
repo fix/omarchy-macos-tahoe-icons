@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Finder (Folio)</title>
+  <defs>
+    
+    <linearGradient id="glassRim" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="72%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cornerGlow" cx="26%" cy="14%" r="62%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leftBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#42c0ff"/>
+      <stop offset="52%" stop-color="#1982f5"/>
+      <stop offset="100%" stop-color="#0b58cf"/>
+    </linearGradient>
+    <linearGradient id="rightIce" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="62%" stop-color="#e9f3ff"/>
+      <stop offset="100%" stop-color="#cde2fb"/>
+    </linearGradient>
+    <linearGradient id="noseShadow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#002b6b" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#002b6b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Soft elevation shadow (QtSvg-native) -->
+  <g transform="translate(0 16) translate(256 256) scale(1.02) translate(-256 -256)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.10"/>
+  </g>
+  <g transform="translate(0 10) translate(256 256) scale(1.008) translate(-256 -256)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.16"/>
+  </g>
+  <g transform="translate(0 4)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.22"/>
+  </g>
+  <!-- Full ice-white squircle base -->
+  <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="url(#rightIce)"/>
+  <!-- Left blue face following the exact left squircle perimeter -->
+  <path d="M 278,36 C 270,36 263,36 256,36 C 138,36 88,36 62,62 C 36,88 36,138 36,256 C 36,374 36,424 62,450 C 88,476 138,476 256,476 C 262,476 268,476 274,476 C 254,412 254,344 268,276 H 220 C 220,202 238,118 278,36 Z" fill="url(#leftBlue)"/>
+  <!-- Subtle shadow cast by nose onto the light half -->
+  <path d="M 278,36 C 238,118 220,202 220,276 H 268 C 254,344 254,412 274,476 H 294 C 274,412 274,344 288,266 H 240 C 240,200 258,120 296,36 Z" fill="url(#noseShadow)"/>
+  <!-- Eyes -->
+  <rect x="148" y="160" width="24" height="58" rx="12" fill="#182233"/>
+  <rect x="340" y="160" width="24" height="58" rx="12" fill="#182233"/>
+  <circle cx="156" cy="174" r="4" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="348" cy="174" r="4" fill="#ffffff" fill-opacity="0.55"/>
+  <!-- Iconic Finder smile -->
+  <path d="M 134,318 C 176,374 336,374 378,318" fill="none" stroke="#182233" stroke-width="22" stroke-linecap="round"/>
+  
+  <!-- Liquid Glass specular sheen & luminous rim (strictly inside squircle) -->
+  <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="url(#cornerGlow)"/>
+  <path d="M 256,40 C 371,40 420,40 446,66 C 464,84 470,118 472,192 C 386,232 126,232 40,192 C 42,118 48,84 66,66 C 92,40 141,40 256,40 Z" fill="url(#topSheen)"/>
+  <path d="M 256,40 C 371,40 420,40 446,66 C 472,92 472,141 472,256 C 472,371 472,420 446,446 C 420,472 371,472 256,472 C 141,472 92,472 66,446 C 40,420 40,371 40,256 C 40,141 40,92 66,66 C 92,40 141,40 256,40 Z" fill="none" stroke="url(#glassRim)" stroke-width="5"/>
+</svg>

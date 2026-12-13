@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Google Chrome</title>
+  <defs>
+    
+    <linearGradient id="glassRim" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="72%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cornerGlow" cx="26%" cy="14%" r="62%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bgPearl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e3eaf4"/>
+    </linearGradient>
+    <linearGradient id="gcRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff5247"/>
+      <stop offset="100%" stop-color="#d92b21"/>
+    </linearGradient>
+    <linearGradient id="gcGreen" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#3cd070"/>
+      <stop offset="100%" stop-color="#1e9c49"/>
+    </linearGradient>
+    <linearGradient id="gcYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd645"/>
+      <stop offset="100%" stop-color="#f2a900"/>
+    </linearGradient>
+    <radialGradient id="gcBlue" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#5cb3ff"/>
+      <stop offset="100%" stop-color="#1565d8"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Soft elevation shadow (QtSvg-native) -->
+  <g transform="translate(0 16) translate(256 256) scale(1.02) translate(-256 -256)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.10"/>
+  </g>
+  <g transform="translate(0 10) translate(256 256) scale(1.008) translate(-256 -256)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.16"/>
+  </g>
+  <g transform="translate(0 4)">
+    <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="#000000" fill-opacity="0.22"/>
+  </g>
+  <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="url(#bgPearl)"/>
+  <g transform="translate(88 88) scale(14)">
+    <circle cx="12" cy="12.5" r="11.6" fill="#000000" fill-opacity="0.14"/>
+    <path d="M12 6.545H22.69A12 12 0 0 0 1.931 5.47L7.276 14.727Z" fill="url(#gcRed)"/>
+    <path d="M7.276 14.727L1.931 5.47A12 12 0 0 0 11.379 23.985L16.724 14.727Z" fill="url(#gcGreen)"/>
+    <path d="M16.724 14.727L11.379 23.985A12 12 0 0 0 22.69 6.545H12Z" fill="url(#gcYellow)"/>
+    <circle cx="12" cy="12" r="5.5" fill="#ffffff"/>
+    <circle cx="12" cy="12" r="4.35" fill="url(#gcBlue)"/>
+  </g>
+  
+  <!-- Liquid Glass specular sheen & luminous rim (strictly inside squircle) -->
+  <path d="M 256,36 C 374,36 424,36 450,62 C 476,88 476,138 476,256 C 476,374 476,424 450,450 C 424,476 374,476 256,476 C 138,476 88,476 62,450 C 36,424 36,374 36,256 C 36,138 36,88 62,62 C 88,36 138,36 256,36 Z" fill="url(#cornerGlow)"/>
+  <path d="M 256,40 C 371,40 420,40 446,66 C 464,84 470,118 472,192 C 386,232 126,232 40,192 C 42,118 48,84 66,66 C 92,40 141,40 256,40 Z" fill="url(#topSheen)"/>
+  <path d="M 256,40 C 371,40 420,40 446,66 C 472,92 472,141 472,256 C 472,371 472,420 446,446 C 420,472 371,472 256,472 C 141,472 92,472 66,446 C 40,420 40,371 40,256 C 40,141 40,92 66,66 C 92,40 141,40 256,40 Z" fill="none" stroke="url(#glassRim)" stroke-width="5"/>
+</svg>
